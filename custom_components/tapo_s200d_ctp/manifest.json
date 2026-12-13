@@ -1,0 +1,11 @@
+{
+  "domain": "tapo_s200d_ctp",
+  "name": "TP-Link Tapo S200D Button (CTP)",
+  "codeowners": ["@charlieporth"],
+  "config_flow": true,
+  "documentation": "https://github.com/charlieporth/ha-tp-link-s200d-button-ctp",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/charlieporth/ha-tp-link-s200d-button-ctp/issues",
+  "requirements": ["python-kasa>=0.10.0"],
+  "version": "1.0.0"
+}

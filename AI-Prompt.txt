@@ -1,0 +1,18 @@
+Can you make a custom plugin for home assistant?
+Make it in this dir.
+I also want you to write a README.md and a AI-Changelog.md in this dir
+you should deploy on max-ubuntu-server to test
+Prompt me for max-ubuntu-servers creds if you don't have them
+max-ubuntu-server is accable via tailscale
+I want you to create a plugin that recozizz all of the tplink tapo s200d functions
+
+
+
+# Secondary
+
+
+pubish git resullts and comments  
+
+## 
+# agy   --dangerously-skip-permissions
+# agy --conversation=461a856e-42d3-41bf-b24b-0d79da0d869c

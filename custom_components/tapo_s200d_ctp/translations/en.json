@@ -1,0 +1,111 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Tapo Smart Hub",
+        "description": "Enter the local IP address of your Tapo Hub (e.g. H100 or H200) and your TP-Link / Tapo account credentials. All paired S200D and S200B buttons will be discovered automatically.",
+        "data": {
+          "host": "Tapo Hub IP Address",
+          "username": "Tapo Account Email",
+          "password": "Tapo Account Password",
+          "poll_interval": "Event Poll Interval (seconds)"
+        },
+        "data_description": {
+          "host": "Local IPv4 address of the Tapo H100/H200 hub (for example, 192.168.1.100).",
+          "username": "Email address used to sign in to the Tapo mobile app.",
+          "password": "Password for your Tapo account.",
+          "poll_interval": "How often to poll the hub for new button clicks and dial rotations (0.2s - 5.0s; default 0.5s)."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Tapo Hub",
+        "description": "Update the Tapo credentials for the hub at {host}.",
+        "data": {
+          "username": "Tapo Account Email",
+          "password": "Tapo Account Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Tapo Hub",
+        "description": "Update the local IP address or Tapo account credentials for this hub.",
+        "data": {
+          "host": "Tapo Hub IP Address",
+          "username": "Tapo Account Email",
+          "password": "Tapo Account Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach the Tapo Hub at that IP address. Verify the hub is online and on the same network.",
+      "invalid_auth": "Authentication failed. Double-check your Tapo account email and password (and ensure Third-Party Compatibility is enabled in the Tapo app).",
+      "unknown": "An unexpected error occurred while connecting to the Tapo Hub."
+    },
+    "abort": {
+      "already_configured": "This Tapo Hub is already configured.",
+      "reauth_successful": "Re-authentication succeeded.",
+      "reconfigure_successful": "Reconfiguration succeeded.",
+      "unique_id_mismatch": "The hub at the new IP address has a different device ID than the originally configured hub."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tapo S200D Polling Options",
+        "description": "Tune trigger-log polling responsiveness and metadata refresh cadence.",
+        "data": {
+          "poll_interval": "Event Poll Interval (seconds)",
+          "metadata_interval": "Hub Metadata Refresh Interval (seconds)",
+          "page_size": "Trigger Log Page Size"
+        }
+      }
+    }
+  },
+  "entity": {
+    "event": {
+      "action": {
+        "name": "Action",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "single_click": "Single click",
+              "double_click": "Double click",
+              "rotate_clockwise": "Rotate clockwise",
+              "rotate_counterclockwise": "Rotate counter-clockwise"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "last_action": {
+        "name": "Last action"
+      },
+      "last_rotation": {
+        "name": "Last rotation"
+      },
+      "event_count": {
+        "name": "Event count"
+      },
+      "rssi": {
+        "name": "Signal strength"
+      },
+      "signal_level": {
+        "name": "Signal level"
+      }
+    },
+    "binary_sensor": {
+      "battery_low": {
+        "name": "Battery low"
+      }
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "single_click": "Single click",
+      "double_click": "Double click",
+      "rotate_clockwise": "Rotated clockwise",
+      "rotate_counterclockwise": "Rotated counter-clockwise",
+      "rotation": "Rotated (any direction)"
+    }
+  }
+}
