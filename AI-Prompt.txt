@@ -5,13 +5,19 @@ you should deploy on max-ubuntu-server to test
 Prompt me for max-ubuntu-servers creds if you don't have them
 max-ubuntu-server is accable via tailscale
 I want you to create a plugin that recozizz all of the tplink tapo s200d functions
-
+add an icon
 
 
 # Secondary
 
 
 pubish git resullts and comments  
+
+give this plugin an icon  
+
+publish this plugin to hacs or marketplace 
+
+add an icon
 
 ## 
 # agy   --dangerously-skip-permissions

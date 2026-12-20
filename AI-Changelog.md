@@ -2,6 +2,15 @@
 
 All notable changes made to **TP-Link Tapo S200D Button (CTP)** (`tapo_s200d_ctp`) with AI assistance.
 
+## 1.0.1 (2026-12-19) — Brand Icon
+
+**Request:** Add an icon.
+
+### Added
+- **Local Home Assistant Brand Icons (`custom_components/tapo_s200d_ctp/brand/`):**
+  - `icon.png` (`256×256` RGBA PNG) and `icon@2x.png` (`512×512` RGBA PNG) — custom Tapo S200D rotary dimmer dial icon with rotation arrows on a transparent rounded-square teal-cyan badge.
+  - Deployed to `max-ubuntu-server` and verified served locally by Home Assistant's `/api/brands/integration/tapo_s200d_ctp/icon.png` endpoint.
+
 ## 1.0.0 (2026-12-12) — Initial Release
 
 **Request:** Create a custom Home Assistant plugin in `ha-tp-link-s200d-button-ctp` that recognizes all TP-Link Tapo S200D functions, include `README.md` and `AI-Changelog.md`, and deploy/test on `max-ubuntu-server` over Tailscale.
